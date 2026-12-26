@@ -1,0 +1,6 @@
+_site/
+.claude/
+Thumbs.db
+.DS_Store
+*.log
+CoolFlow-backup*.json
